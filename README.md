@@ -120,28 +120,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://nyria.io)
 - [Documentation](https://docs.nyria.io/rest-api)
 - [Getting started](https://nyria.io/guides/tradier-api-tradingview)
-- [API reference](https://docs.nyria.io/rest-api)
 - [Pricing](https://nyria.io/pricing)
 - [Support](https://nyria.io/support)
 - [Changelog](https://nyria.io/changelog)
+- [Blog](https://nyria.io/guides)
 - [Security](https://nyria.io/security)
 - [Terms of service](https://nyria.io/terms)
 - [Privacy policy](https://nyria.io/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 43.6** — developing · rubric 0.30.0 · scored 2026-12-15
+**Kin Score 58.2** — strong · rubric 0.27.0 · scored 2026-12-15
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 19.2 |
-| Contract governance | 22.0 |
-| Operational transparency | 31.0 |
-| Developer ergonomics | 61.9 |
-| Access clarity | 51.1 |
+| Discoverability | 58.9 |
+| Contract quality | 46.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 34.2 |
+| Developer ergonomics | 63.6 |
+| Access clarity | 60.0 |
 
-**Agent readiness 21.4** — agent-aware
+**Agent readiness 30.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -154,8 +154,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | documented (partial credit) |
-| Agent Skills | — |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
@@ -167,10 +167,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
-| Unattended Agent Grants | na |
 
 **Regulatory alignment 34.3** — Securities & Market Data
 
