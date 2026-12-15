@@ -120,6 +120,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://nyria.io)
 - [Documentation](https://docs.nyria.io/rest-api)
 - [Getting started](https://nyria.io/guides/tradier-api-tradingview)
+- [API reference](https://docs.nyria.io/rest-api)
 - [Pricing](https://nyria.io/pricing)
 - [Support](https://nyria.io/support)
 - [Changelog](https://nyria.io/changelog)
@@ -129,18 +130,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 55.9** — strong · rubric 0.30.0 · scored 2026-12-10
+**Kin Score 43.6** — developing · rubric 0.30.0 · scored 2026-12-15
 
 | Facet | Score |
 |---|---|
-| Discoverability | 76.8 |
-| Contract quality | 48.1 |
-| Contract governance | 79.1 |
+| Discoverability | 75.0 |
+| Contract quality | 19.2 |
+| Contract governance | 22.0 |
 | Operational transparency | 31.0 |
-| Developer ergonomics | 54.8 |
-| Access clarity | 48.5 |
+| Developer ergonomics | 61.9 |
+| Access clarity | 51.1 |
 
-**Agent readiness 23.6** — agent-aware
+**Agent readiness 21.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
